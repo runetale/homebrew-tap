@@ -5,21 +5,21 @@
 class Runetale < Formula
   desc "P2P mesh network using WireGuard"
   homepage "https://runetale.com/"
-  version "1.0.18"
+  version "1.0.19"
   license "BSD3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.18/runetale_1.0.18_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "46b5ce98bc50b61d4373a5afe449c0d5c9f59ed4491f8edbabd3ca96d7a0a9f7"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.19/runetale_1.0.19_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "620b73ca2ff00edd9ce0428a36f2e8305928489f12ad0ce1a4ab5f9ccea4e76c"
 
       def install
         bin.install "runetale"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.18/runetale_1.0.18_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "25b9f48f6b88f5ed4911e7851e0156eb9ac1e4deafdeafddcc469f7d15c74393"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.19/runetale_1.0.19_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "abec48a2e694b6403edcae172c2a896bd688463f97c0269260e32c50f3b830f3"
 
       def install
         bin.install "runetale"
@@ -29,24 +29,24 @@ class Runetale < Formula
 
   on_linux do
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.18/runetale_1.0.18_linux_armv6.tar.gz", using: CurlDownloadStrategy
-      sha256 "2965533ab1f8551b5ea4db04741b4a4561a3bd61333a0eaa2e058cc33c2b2ce5"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.19/runetale_1.0.19_linux_armv6.tar.gz", using: CurlDownloadStrategy
+      sha256 "30c796d1625b7829122cd5bf10bcaf2f87783a85cc1a682327478b029aa6913d"
 
       def install
         bin.install "runetale"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.18/runetale_1.0.18_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "e9e774e5b7b90c0f11c6615e149b4e5c156e94f0c3ded1f4a6a05f8e0d7d31a3"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.19/runetale_1.0.19_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "842769d90717d8cde1f9d02cb3b645fe498be65ca12a2d7a5e9b7dd5ce14d948"
 
       def install
         bin.install "runetale"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.18/runetale_1.0.18_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "9ebedfa51baef68086d47bb81d79db299d72c508c307c9ca84dfdd3211054ca8"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.19/runetale_1.0.19_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "3e2d8f7c7ea220efe2198a9a876b6d7254b28163c1bfd53a5be4ff2b59fbe828"
 
       def install
         bin.install "runetale"
