@@ -5,21 +5,21 @@
 class Runetaled < Formula
   desc "p2p mesh network"
   homepage "https://runetale.com/"
-  version "1.0.21"
+  version "1.0.22"
   license "BSD3"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.21/runetaled_1.0.21_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "5dc815aaa2eca090e2788ca1fd2ec32db3cb8b53e2b083823c28b352412d711a"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.22/runetaled_1.0.22_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "422b8f57711a3b71b1dfe12168e0ba4829044c1d526c22d21907ccdafd6f2124"
 
       def install
         bin.install "runetaled"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.21/runetaled_1.0.21_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "11ea496a58c98bb1b518cb642eae99ededc5deeec89dc811f89d0ad550b399b2"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.22/runetaled_1.0.22_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "5286ddb5f16fcba22b4cdfd0b12753148881a0c43b2242a34d48f56f30d5eec6"
 
       def install
         bin.install "runetaled"
@@ -29,24 +29,24 @@ class Runetaled < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.21/runetaled_1.0.21_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "a3489bcd6e66f1c2a1ceb5a24a4c466da832de99dc3f402acf9e99cdd5398349"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.22/runetaled_1.0.22_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "4ca0737f42bb5f9fecdc15b1caa3bb998fa7a4ec7892897e62f55cb08f8182ab"
 
       def install
         bin.install "runetaled"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.21/runetaled_1.0.21_linux_armv6.tar.gz", using: CurlDownloadStrategy
-      sha256 "6157024183f2ef460df8c438f6f47eba9192bcc0a5b64320b0e3d3cb195d48d2"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.22/runetaled_1.0.22_linux_armv6.tar.gz", using: CurlDownloadStrategy
+      sha256 "c35c9177855c31e1424c7d4a0f896725a75865a465f1a20a83d7b77f0d4b02f8"
 
       def install
         bin.install "runetaled"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/runetale/releases/download/v1.0.21/runetaled_1.0.21_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "f9886bcf9ad78f1f10f3ab98de3b1bf0b5e5d93e37457ab9daf820b05742df1a"
+      url "https://github.com/runetale/runetale/releases/download/v1.0.22/runetaled_1.0.22_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "a6d424aaeb6803ee563435d29086eb5a528d835c52ce622fdf147b3b61f4aa1d"
 
       def install
         bin.install "runetaled"
