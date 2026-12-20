@@ -5,28 +5,28 @@
 class Sekisho < Formula
   desc "Privileged access over the Runetale mesh, with credentials Runetale cannot read"
   homepage "https://runetale.com/"
-  version "0.1.2"
+  version "0.2.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/runetale/sekisho-releases/releases/download/v0.1.2/sekisho_0.1.2_darwin_arm64.tar.gz"
-      sha256 "01697e09da5df124f1b2dfbbb2d9af3d9183ee060814fe6a24094507dd016c28"
+      url "https://github.com/runetale/sekisho-releases/releases/download/v0.2.0/sekisho_0.2.0_darwin_arm64.tar.gz"
+      sha256 "7a634f299d55780db721c2755a694e8ed38ae88529356ac79fcc4a94aa5f3e15"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/sekisho-releases/releases/download/v0.1.2/sekisho_0.1.2_darwin_amd64.tar.gz"
-      sha256 "de4d268618e37c704a540a14a86d1933bddcbda5fa2348e30b5106692aedcb97"
+      url "https://github.com/runetale/sekisho-releases/releases/download/v0.2.0/sekisho_0.2.0_darwin_amd64.tar.gz"
+      sha256 "ae750ee2a5bbdf0a066d5b18871d3ea366415a9d042b0746d99259adc33f138b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runetale/sekisho-releases/releases/download/v0.1.2/sekisho_0.1.2_linux_arm64.tar.gz"
-      sha256 "19d225769376e60b5053cae132e07dbffcd5f04dbc11b7c13979f07d19dfee44"
+      url "https://github.com/runetale/sekisho-releases/releases/download/v0.2.0/sekisho_0.2.0_linux_arm64.tar.gz"
+      sha256 "ed1632f3c005b4ce670392aa778c49384830a36a8046c4340c930e00523c3072"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runetale/sekisho-releases/releases/download/v0.1.2/sekisho_0.1.2_linux_amd64.tar.gz"
-      sha256 "c7026194319dda2d62783f1f761349c9be3815fb594c1b244d5960965575705b"
+      url "https://github.com/runetale/sekisho-releases/releases/download/v0.2.0/sekisho_0.2.0_linux_amd64.tar.gz"
+      sha256 "9a63c24186e0d1dfef96df03123a5deb4ffff852f051e97bd60fde252646a990"
     end
   end
 
